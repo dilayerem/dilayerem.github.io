@@ -1,0 +1,19 @@
+# Local editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Keep the setup guide, credentials and local CV sources out of the site
+BASLA.html
+.env
+.env.*
+*.pem
+*.key
+*.tex
+*.docx
+*.aux
+*.log
+*.zip
+*.pdf
+!Dilay_Erem_Karabag_CV.pdf
